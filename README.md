@@ -1,8 +1,6 @@
 ﻿# Doctor Appointment 🩺
 Online registry for patients who want to make an appointment with their doctor 🧑‍⚕️
 
-This is an ongoing ASP.NET Core 8 project based on the old [Patient's Registry](https://github.com/alexandra-valkova/PatientsRegistry) project :octocat:
-
 It implements the following ⬇️
 - **Clean Architecture**;
 - ASP.NET **Identity** Authentication and Role-Based Authorization;
